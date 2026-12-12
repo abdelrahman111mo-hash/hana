@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hana - My Special Person ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Amiri:wght@700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Welcome Section -->
+
+    <section class="hero" id="home">
+
+        <div class="content">
+
+            <div class="top-label">
+                A SPECIAL GIFT FOR SOMEONE SPECIAL
+            </div>
+
+            <div class="main-heart">💗</div>
+
+            <h1>هنا ❤️</h1>
+
+            <p>
+              
+                <br>
+                جاهزة تشوفي هديتك؟ 
+            </p>
+
+            <button class="gift-btn" onclick="openGift()">
+                افتحي هديتك
+                <span>❤️</span>
+            </button>
+
+            <div class="bottom-text">
+                MADE WITH ENG.ABDO🖤
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Surprise Section -->
+
+    <section id="surprise">
+
+        <div class="surprise-content">
+
+            <div class="small-title">
+                THIS IS FOR YOU HANA
+            </div>
+
+            <h2>أجمل حاجه في حياتي ❤️</h2>
+
+            <p class="subtitle">
+              ...
+            </p> انا هديتك
+
+            <!-- Your Photo -->
+
+<div class="photo-card">
+
+    <img src="IMG_9417.jpeg" class="first-img">
+
+    <img src="img_0842.jpeg" class="second-img">
+
+    <img src="IMG_1059.jpeg" class="third-img">
+
+    <img src="IMG_1057.webp" class="fourth-img">
+
+    <img src="53D3A9F0-0319-4764-8F77-526CB139BA6F.jpeg" class="fifth-img">
+    
+</div>
+
+
+
+            <!-- Love Letter -->
+
+            <div class="love-card">
+
+                <div class="letter-heart">💖</div>
+
+                    <br><br>
+
+                    <strong>بحبك يا هنا ❤️</strong>
+
+                    <br>
+
+                </p>
+
+            </div>
+
+
+            <!-- Final Message -->
+
+            <div class="final-message">
+
+                <div class="big-heart">❤️</div>
+
+                <h2>Hana, You're GAMOSA</h2>
+
+                <p>
+                  
+                    <br>
+
+                <div class="forever">
+                ALWAYS MINE
+                </div>
+
+            </div>
+
+            <footer>
+           Hana 🖤💗
+            </footer>
+
+        </div>
+
+    </section>
+
+
+    <!-- JavaScript -->
+
+    <script>
+
+        function openGift() {
+
+            const home = document.getElementById("home");
+            const surprise = document.getElementById("surprise");
+
+            home.style.display = "none";
+            surprise.style.display = "block";
+
+            window.scrollTo(0, 0);
+
+            for (let i = 0; i < 40; i++) {
+
+                setTimeout(createHeart, i * 100);
+
+            }
+
+        }
+
+
+        function createHeart() {
+
+            const heart = document.createElement("div");
+
+            heart.className = "floating-heart";
+
+            const hearts = ["❤️", "💗", "💕", "💖", "🌸"];
+
+            heart.innerHTML =
+                hearts[Math.floor(Math.random() * hearts.length)];
+
+            heart.style.left = Math.random() * 100 + "vw";
+
+            heart.style.fontSize =
+                (15 + Math.random() * 30) + "px";
+
+            heart.style.animationDuration =
+                (3 + Math.random() * 4) + "s";
+
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+
+                heart.remove();
+
+            }, 8000);
+
+        }
+
+
+        setInterval(createHeart, 700);
+
+    </script>
+
+</body>
+</html>
